@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAĞ SALİM - İş Güvenliği Denetimi</title>
+    <link rel="stylesheet" href="/static/style.css?v=3">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="background-glow"></div>
+
+    <nav>
+        <div class="logo">
+            <span class="logo-text">SAĞ <span>SALİM</span></span>
+        </div>
+    </nav>
+
+    <main>
+        <header>
+            <h1>İş Güvenliği Ekipman <span>Tespiti</span></h1>
+            <p>Yapay zeka gücüyle iş sahası güvenliğini sağlayın ve ekipman kullanımını anlık takip edin.</p>
+        </header>
+
+        <section class="dashboard">
+            <!-- Ana Seçenekler -->
+            <div class="action-grid">
+                <div class="card glass interact-card" id="drop-zone" title="Görsel veya Video Yükle">
+                    <div class="upload-icon">📤</div>
+                    <h2>Gözlem Yükle</h2>
+                    <p>Cihazınızdan görsel veya video seçerek analiz başlatın.</p>
+                    <input type="file" id="file-input" hidden accept="image/*,video/*">
+                    <button class="btn-primary">Dosya Seç</button>
+                </div>
+
+                <div class="card glass interact-card" id="webcam-btn" title="Canlı Kamera Denetimi">
+                    <div class="upload-icon">🎥</div>
+                    <h2>Canlı Kamera</h2>
+                    <p>Kamerayı kullanarak anlık işçi denetimi başlatın.</p>
+                    <button class="btn-primary">Kamerayı Başlat</button>
+                </div>
+            </div>
+
+            <!-- Sonuç Paneli (Başlangıçta Gizli) -->
+            <div class="results-container hidden" id="results-section">
+                <div class="visual-panel card glass">
+                    <div class="panel-header">
+                        <h3>Denetim Ekranı</h3>
+                        <span class="badge" id="latency">Bekleniyor...</span>
+                    </div>
+                    <div class="image-wrapper">
+                        <video id="camera-video" class="camera-video hidden" autoplay playsinline muted></video>
+                        <canvas id="camera-canvas" class="hidden"></canvas>
+                        <img id="result-image" src="" alt="Tespit Sonucu">
+                        <div id="video-controls" class="video-controls hidden">
+                            <button id="play-pause-btn" class="control-btn">⏸</button>
+                            <input type="range" id="video-progress" class="progress-slider" min="0" value="0">
+                            <span id="video-time" class="time-display">00:00 / 00:00</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="stats-panel card glass">
+                    <div class="panel-header">
+                        <h3>İstatistikler</h3>
+                    </div>
+                    <div id="stats-list" class="stats-grid">
+                        <!-- İstatistikler JS ile buraya gelecek -->
+                    </div>
+                    <div class="summary-box">
+                        <h4>Bulgular</h4>
+                        <p id="summary-text">Nesne bekleniyor...</p>
+                    </div>
+                    <button class="btn-secondary" onclick="resetApp()">Yeni Denetim Başlat</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="features">
+            <div class="feature-item">
+                <span class="icon">🔍</span>
+                <h4>Geniş Tespit</h4>
+                <p>Kask, yelek, maske ve iş makinelerini otomatik algılar.</p>
+            </div>
+            <div class="feature-item">
+                <span class="icon">⚡</span>
+                <h4>Anlık Bildirim</h4>
+                <p>İhlal durumunda sesli ve görsel olarak anında uyarır.</p>
+            </div>
+            <div class="feature-item">
+                <span class="icon">🛡️</span>
+                <h4>Saha Güvenliği</h4>
+                <p>İş sahasını 7/24 denetleyerek riskleri minimize eder.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 SAĞ SALİM - Yapay Zeka İş Güvenliği Asistanı</p>
+    </footer>
+
+    <script src="/static/script.js?v=10"></script>
+</body>
+
+</html>
