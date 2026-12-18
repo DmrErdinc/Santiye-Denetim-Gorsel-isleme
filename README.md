@@ -1,4 +1,14 @@
-# SAĞ SALİM - İş Güvenliği Denetimi
+# SAĞ SALİM — PPE Detection & Occupational Safety
+
+**Computer vision · Python · YOLO · OpenCV · FastAPI**
+
+An AI-based occupational safety prototype that detects personal protective equipment and site objects in images, videos and live camera streams. The project combines model inference, video processing and a browser-based monitoring interface.
+
+> Research and demonstration software. Detection results can contain false positives and false negatives; this tool does not replace qualified safety inspections.
+
+[Developer portfolio](https://github.com/DmrErdinc)
+
+## Türkçe proje açıklaması
 
 SAĞ SALİM, iş sahalarında kişisel koruyucu ekipman kullanımını yapay zeka ile denetleyen bir web uygulamasıdır. YOLO tabanlı model ile görsel, video ve kamera görüntülerinde kask, maske, güvenlik yeleği, personel, araç ve iş makinesi gibi nesneler tespit edilir.
 
